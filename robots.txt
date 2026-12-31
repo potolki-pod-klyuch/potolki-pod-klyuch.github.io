@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://potolki-pod-klyuch.github.io/sitemap.xml
